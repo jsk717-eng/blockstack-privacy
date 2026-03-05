@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Stack - 개인정보처리방침 | Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans KR', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 24px;
+            color: #1a1a2e;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 32px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #eee;
+        }
+        h2 {
+            font-size: 18px;
+            color: #1a1a2e;
+            margin-top: 28px;
+            margin-bottom: 12px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #444;
+            margin-bottom: 8px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        .lang-toggle {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .lang-toggle button {
+            padding: 6px 16px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            background: #fff;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .lang-toggle button.active {
+            background: #1a1a2e;
+            color: #fff;
+            border-color: #1a1a2e;
+        }
+        .section-en { display: none; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0 20px;
+        }
+        th, td {
+            padding: 10px 12px;
+            border: 1px solid #e0e0e0;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background: #f5f5f5;
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lang-toggle">
+            <button id="btn-ko" class="active" onclick="showLang('ko')">한국어</button>
+            <button id="btn-en" onclick="showLang('en')">English</button>
+        </div>
+
+        <!-- 한국어 -->
+        <div id="section-ko" class="section-ko">
+            <h1>Block Stack 개인정보처리방침</h1>
+            <p class="subtitle">시행일: 2026년 3월 5일 | 최종 수정일: 2026년 3월 5일</p>
+
+            <p>GameFactory(이하 "회사")는 Block Stack(이하 "앱") 이용자의 개인정보를 중요시하며, 관련 법령을 준수하고 있습니다. 본 개인정보처리방침은 앱이 어떤 정보를 수집하고 어떻게 사용하는지 설명합니다.</p>
+
+            <h2>1. 수집하는 정보</h2>
+            <p>본 앱은 자체적으로 개인정보를 수집하지 않습니다. 다만, 앱에 포함된 제3자 서비스(광고 SDK)가 다음 정보를 자동으로 수집할 수 있습니다:</p>
+            <table>
+                <tr><th>수집 항목</th><th>수집 주체</th><th>수집 목적</th></tr>
+                <tr><td>광고 ID (GAID)</td><td>Google AdMob</td><td>맞춤형 광고 제공</td></tr>
+                <tr><td>기기 정보 (모델, OS 버전)</td><td>Google AdMob</td><td>광고 호환성 확인</td></tr>
+                <tr><td>대략적 위치 (IP 기반)</td><td>Google AdMob</td><td>지역 기반 광고 제공</td></tr>
+                <tr><td>앱 사용 데이터</td><td>Google AdMob</td><td>광고 성과 측정</td></tr>
+            </table>
+
+            <h2>2. 정보 사용 목적</h2>
+            <ul>
+                <li>광고 표시 및 광고 성과 분석</li>
+                <li>앱 기능 개선 및 오류 수정</li>
+            </ul>
+
+            <h2>3. 제3자 서비스</h2>
+            <p>본 앱은 다음 제3자 서비스를 사용합니다:</p>
+            <ul>
+                <li><strong>Google AdMob</strong>: 광고 제공 서비스
+                    <br>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
+                </li>
+                <li><strong>Google UMP (User Messaging Platform)</strong>: GDPR/개인정보 동의 관리</li>
+            </ul>
+
+            <h2>4. 데이터 저장</h2>
+            <p>본 앱은 기기 내부(SharedPreferences)에 다음 정보만 저장합니다:</p>
+            <ul>
+                <li>최고 점수</li>
+                <li>총 게임 횟수 (광고 빈도 제어용)</li>
+            </ul>
+            <p>이 데이터는 서버로 전송되지 않으며, 앱 삭제 시 함께 삭제됩니다.</p>
+
+            <h2>5. 아동 보호</h2>
+            <p>본 앱은 만 13세 미만 아동을 대상으로 하지 않습니다. 만 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+            <h2>6. GDPR (유럽 일반 개인정보 보호 규정)</h2>
+            <p>유럽 경제 지역(EEA) 사용자의 경우, 앱 첫 실행 시 Google UMP를 통해 개인정보 수집 및 광고에 대한 동의를 요청합니다. 사용자는 언제든지 기기 설정에서 광고 개인 최적화를 거부할 수 있습니다.</p>
+
+            <h2>7. 사용자 권리</h2>
+            <ul>
+                <li>광고 ID 재설정: 기기 설정 → Google → 광고 → 광고 ID 재설정</li>
+                <li>맞춤 광고 거부: 기기 설정 → Google → 광고 → 광고 개인 최적화 해제</li>
+                <li>데이터 삭제: 앱 삭제 시 모든 로컬 데이터가 삭제됩니다</li>
+            </ul>
+
+            <h2>8. 개인정보처리방침 변경</h2>
+            <p>본 방침이 변경되는 경우, 이 페이지에 업데이트하며 시행일을 변경합니다. 중대한 변경 시 앱 내 공지를 통해 알려드립니다.</p>
+
+            <h2>9. 문의처</h2>
+            <p>개인정보 관련 문의사항이 있으시면 아래로 연락해 주세요:</p>
+            <ul>
+                <li>이메일: <a href="mailto:gamefactory.privacy@gmail.com">gamefactory.privacy@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <!-- English -->
+        <div id="section-en" class="section-en">
+            <h1>Block Stack Privacy Policy</h1>
+            <p class="subtitle">Effective Date: March 5, 2026 | Last Updated: March 5, 2026</p>
+
+            <p>GameFactory ("we", "us", or "our") respects the privacy of Block Stack ("the App") users and complies with applicable laws. This Privacy Policy explains what information is collected and how it is used.</p>
+
+            <h2>1. Information We Collect</h2>
+            <p>The App does not directly collect personal information. However, third-party services (advertising SDKs) integrated into the App may automatically collect the following:</p>
+            <table>
+                <tr><th>Data Type</th><th>Collected By</th><th>Purpose</th></tr>
+                <tr><td>Advertising ID (GAID)</td><td>Google AdMob</td><td>Personalized advertising</td></tr>
+                <tr><td>Device information (model, OS version)</td><td>Google AdMob</td><td>Ad compatibility</td></tr>
+                <tr><td>Approximate location (IP-based)</td><td>Google AdMob</td><td>Region-based advertising</td></tr>
+                <tr><td>App usage data</td><td>Google AdMob</td><td>Ad performance measurement</td></tr>
+            </table>
+
+            <h2>2. How We Use Information</h2>
+            <ul>
+                <li>Display advertisements and analyze ad performance</li>
+                <li>Improve app functionality and fix errors</li>
+            </ul>
+
+            <h2>3. Third-Party Services</h2>
+            <p>The App uses the following third-party services:</p>
+            <ul>
+                <li><strong>Google AdMob</strong>: Advertising service
+                    <br>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a>
+                </li>
+                <li><strong>Google UMP (User Messaging Platform)</strong>: GDPR/privacy consent management</li>
+            </ul>
+
+            <h2>4. Data Storage</h2>
+            <p>The App stores only the following data locally on your device (SharedPreferences):</p>
+            <ul>
+                <li>High score</li>
+                <li>Total games played (for ad frequency control)</li>
+            </ul>
+            <p>This data is not transmitted to any server and is deleted when the App is uninstalled.</p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>The App is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13.</p>
+
+            <h2>6. GDPR (General Data Protection Regulation)</h2>
+            <p>For users in the European Economic Area (EEA), the App requests consent for data collection and advertising through Google UMP on first launch. Users can opt out of personalized advertising at any time through their device settings.</p>
+
+            <h2>7. Your Rights</h2>
+            <ul>
+                <li>Reset Advertising ID: Device Settings → Google → Ads → Reset advertising ID</li>
+                <li>Opt out of personalized ads: Device Settings → Google → Ads → Opt out of Ads Personalization</li>
+                <li>Data deletion: All local data is deleted when you uninstall the App</li>
+            </ul>
+
+            <h2>8. Changes to This Policy</h2>
+            <p>If this policy is updated, we will post the changes on this page and update the effective date. For significant changes, we will notify users through in-app notices.</p>
+
+            <h2>9. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+            <ul>
+                <li>Email: <a href="mailto:gamefactory.privacy@gmail.com">gamefactory.privacy@gmail.com</a></li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 GameFactory. All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.getElementById('section-ko').style.display = lang === 'ko' ? 'block' : 'none';
+            document.getElementById('section-en').style.display = lang === 'en' ? 'block' : 'none';
+            document.getElementById('btn-ko').className = lang === 'ko' ? 'active' : '';
+            document.getElementById('btn-en').className = lang === 'en' ? 'active' : '';
+        }
+    </script>
+</body>
+</html>
